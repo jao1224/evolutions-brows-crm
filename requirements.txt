@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+psycopg2-binary
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==4.0.1
+slowapi
+redis[hiredis]
+httpx
+python-dotenv
+pytest
+pytest-cov
+hypothesis
